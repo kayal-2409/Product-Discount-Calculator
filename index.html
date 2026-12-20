@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Discount Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Product Discount Calculator</h1>
+        <p>Calculate your product discount easily!</p>
+
+        <label>Product Name</label>
+        <input type="text" id="product" placeholder="Enter product name">
+
+        <label>Original Price (₹)</label>
+        <input type="number" id="price" placeholder="Enter original price">
+
+        <label>Discount Percentage (%)</label>
+        <input type="number" id="discount" placeholder="Enter discount">
+
+        <button onclick="calculateDiscount()">Calculate Discount</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
